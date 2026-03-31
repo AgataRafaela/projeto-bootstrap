@@ -21,5 +21,5 @@ Aplicação web simples e responsiva que consome uma API pública para exibir e 
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/AgataRafaela/user-explorer.git
+git clone https://github.com/AgataRafaela/projeto-bootstrap.git
 ```
